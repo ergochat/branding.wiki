@@ -12,7 +12,7 @@ Ergo.Chat is a project that creates IRC software and runs the Ergo.Chat IRC Netw
 
 ### Ergo IRC Server
 
-The Ergo IRC Server is an IRC server that's designed to be simple to setup, modern, and exciting, while still remaining true to the roots of IRC.
+The Ergo IRC Server is an IRC server that's designed to be simple to setup, modern, and exciting, while still having pretty close links to the oldschool vibes of the protocol.
 
 ### irc-go library
 
