@@ -1,6 +1,6 @@
 # Ergo.Chat
 
-Ergo.Chat is a project that creates IRC software and runs the Ergo.Chat IRC Network.
+Ergo.Chat is a project that creates IRC software and runs the Ergo.Chat IRC Network. The full project name is Ergo.Chat to keep it distinct from anything else named just 'Ergo' out there.
 
 ## Ergo.Chat IRC Network
 
