@@ -20,4 +20,4 @@ The irc-go library is our Golang library for clients, servers, and anything else
 
 ### ircdog
 
-`ircdog` is a basic IRC client designed to let developers debug IRC servers, and to sit in the middle between IRC clients and servers to debug client<->server issues as well.
+`ircdog` is a basic IRC client designed to let developers debug IRC servers, and to sit in the middle between IRC clients and servers to debug client<->server issues as well. `ircdog` is very closely linked to irc-go, so those two can probably use a similar sort of style/theme for their logos. More of 'development tools' than actual production software for regular users.
