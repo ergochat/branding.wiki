@@ -2,17 +2,15 @@
 
 Ergo.Chat is a project that creates IRC software and runs the Ergo.Chat IRC Network. The full project name is Ergo.Chat to keep it distinct from anything else named just 'Ergo' out there.
 
-## Ergo.Chat IRC Network
-
-(I'm not entirely sure what the 'plans' for this network are, but right now we're running the Ergo support channel there and iirc also Palaver or another client).
-
-## Ergo.Chat IRC Software
-
-(This is pretty much just a group where we can coordinate Golang-based IRC project development. All the software that we're planning to bring in here right now is written in Go, etc. I don't think this needs its own separate branding, it'll just be a splash page on the ergo.chat site that links to each of the projects below).
-
-### Ergo IRC Server
+## Ergo IRC Server
 
 The Ergo IRC Server is an IRC server that's designed to be simple to setup, modern, and exciting, while still having pretty close links to the oldschool vibes of the protocol.
+
+## Ergo.Chat IRC Network
+
+This is an experimental chat network that we're running. Right now it has Ergo's support channel and iirc Palaver's looking to put their channel on it as well.
+
+## Other Projects
 
 ### irc-go library
 
